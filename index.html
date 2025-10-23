@@ -1,21 +1,374 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt‑BR">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css" />
-    <title>Document</title>
+   
+  <meta charset="UTF‑8">
+   
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Roger Federer – Oficial</title>
+
+   
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@300;400;600&display=swap"
+    rel="stylesheet">
+
+    <style>
+    /* Paleta de Cores: Incorporando Verde e Dourado/Castanho da Rolex */
+    :root {
+      --color-rolex-green: #006039;
+      /* Verde Principal (Rolex) */
+      --color-rolex-gold: #A37E2C;
+      /* Dourado/Castanho (Rolex) */
+      --color-dark: #231F20;
+      /* Preto quase absoluto */
+      --color-text: #444;
+      --color-light: #fff;
+      --color-background: #F5F5F5;
+      /* Cinza Claro para o Fundo do Body */
+      --color-shadow: rgba(0, 0, 0, 0.08);
+    }
+
+    /* reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background: var(--color-background);
+      color: var(--color-text);
+    }
+
+    header {
+      background: var(--color-rolex-green);
+      color: var(--color-light);
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      background: var(--color-light);
+      box-shadow: 0 1px 3px var(--color-shadow);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    nav .logo {
+      font-family: 'Playfair Display', serif;
+      color: var(--color-rolex-green);
+      font-size: 1.6rem;
+      text-decoration: none;
+    }
+
+    /* Adicionado um novo item na lista e ajustado a margem para incluir o novo link */
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: var(--color-dark);
+      font-weight: 600;
+      transition: color .3s;
+    }
+
+    nav ul li a:hover {
+      color: var(--color-rolex-green);
+    }
+
+    .hero {
+      background: url('imagens/roger2.jpg') no-repeat center/cover;
+      height: 450px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      --color: var(--color-rolex-green);
+      --text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      letter-spacing: 1px;
+    }
+
+
+    .container {
+      max-width: 1100px;
+      margin: 80px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      margin-bottom: 80px;
+      text-align: center;
+    }
+
+    section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      color: var(--color-rolex-green);
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+      letter-spacing: 1px;
+    }
+
+    section p {
+      max-width: 800px;
+      margin: 0 auto 40px;
+      font-size: 1.1rem;
+      color: var(--color-text);
+      line-height: 1.6;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .card {
+      background: var(--color-light);
+      border-radius: 8px;
+      box-shadow: 0 2px 10px var(--color-shadow);
+      padding: 30px;
+      width: 280px;
+      transition: transform .3s, box-shadow .3s;
+      border: 1px solid #eee;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .card h3 {
+      font-family: 'Playfair Display', serif;
+      color: var(--color-rolex-gold);
+      margin-bottom: 15px;
+      font-size: 1.6rem;
+    }
+
+    .card p {
+      color: #666;
+      line-height: 1.4;
+    }
+
+    .video-wrapper {
+      max-width: 800px;
+      margin: 0 auto 60px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    }
+
+    .video-wrapper {
+      max-width: 800px;
+      margin: 0 auto 100px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    }
+
+
+
+    .contact {
+      font-size: 1.1rem;
+      color: var(--color-text);
+    }
+
+    .contact a {
+      color: var(--color-rolex-green);
+      font-weight: 600;
+      text-decoration: none;
+      transition: color .3s;
+    }
+
+    .contact a:hover {
+      color: var(--color-rolex-gold);
+    }
+
+    .foundation-cta {
+      background: var(--color-rolex-green);
+      color: var(--color-light);
+      padding: 60px 20px;
+      margin-top: 40px;
+      border-radius: 8px;
+    }
+
+    .foundation-cta h2 {
+      color: var(--color-light);
+      border: none;
+      margin-bottom: 10px;
+    }
+
+    .foundation-cta p {
+      color: #ccc;
+      margin-bottom: 30px;
+    }
+
+    .foundation-cta .cta-button {
+      display: inline-block;
+      background: var(--color-rolex-gold);
+      color: var(--color-dark);
+      text-decoration: none;
+      font-weight: 700;
+      padding: 12px 30px;
+      border-radius: 5px;
+      transition: background 0.3s;
+      letter-spacing: 1px;
+    }
+
+    .foundation-cta .cta-button:hover {
+      background: var(--color-light);
+    }
+
+    footer {
+      background: var(--color-rolex-green);
+      color: var(--color-light);
+      text-align: center;
+      padding: 25px 0;
+      font-family: 'Open Sans', sans-serif;
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+    }
+
+    footer p {
+      margin: 0;
+    }
+
+    @media(max-width:900px) {
+      .cards {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .card {
+        width: 90%;
+        max-width: 400px;
+      }
+
+      .video-wrapper iframe {
+       height: 100vh; /* ocupa 100% da altura da tela */
+
+      }
+    }
+  </style>
 </head>
 
 <body>
-    <img src="images/zeze.jpg" alt="">
-    <div class="card">
-        <h1>Título</h1>
-        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam, recusandae fuga. Fugiat, delectus enim
-            quam nam atque odio necessitatibus laboriosam! Blanditiis, ducimus! Voluptatum saepe repellendus quia,
-            ratione assumenda quod quam!</p>
-    </div>
+
+    <header>
+        <h1>ROGER FEDERER</h1>
+      </header>
+
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">RF</a>
+            <ul>
+                <li><a href="#sobre">SOBRE</a></li>
+                <li><a href="#recordes">RECORDES</a></li>
+                <li><a href="#fundacao">FUNDAÇÃO</a></li>         <li><a href="#momentos">MOMENTOS</a></li>
+                <li><a href="#contato">CONTATO</a></li>
+              </ul>
+          </div>
+      </nav>
+
+    <div class="hero">Legado em Quadra</div>
+
+    <div class="container">
+        <section id="sobre">
+            <h2>Sobre o Mestre</h2>
+            <p>Roger Federer, nascido em 8 de agosto de 1981, na Suíça, é amplamente reconhecido como um dos maiores
+        tenistas da história, com estilo, elegância e técnica incomparáveis.</p>
+            <iframe width="100%" height="450" src="https://www.youtube.com/embed/euH8wdUaN4s?si=bxkU1MdzeX663KAk"
+        title="Roger Federer Highlights" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+      </iframe>
+  </div> <!-- Fecha o video-wrapper -->
+
+  <section id="recordes">
+
+
+
+        <section id="recordes">
+            <h2>Recordes & Títulos</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>20 Grand Slams</h3>
+                    <p>Conquistou 20 títulos de Grand Slam, incluindo oito Wimbledon, seis Australian Open, cinco US
+            Open e um Roland Garros.</p>
+                  </div>
+                <div class="card">
+                    <h3>237 Semanas no Top 1</h3>
+                    <p>Manteve‑se no topo do ranking por 237 semanas consecutivas — uma marca histórica.</p>
+                  </div>
+                <div class="card">
+                    <h3>Medalhas Olímpicas</h3>
+                    <p>Ganhou ouro em duplas (Pequim 2008) e prata em simples (Londres 2012).</p>
+                  </div>
+              </div>
+          </section>
+
+            <section id="fundacao">
+            <h2>O Impacto Fora da Quadra</h2>
+            <div class="foundation-cta">
+                <h2>Roger Federer Foundation</h2>
+                <p>A missão de Roger se estende para além do tênis. Conheça a fundação que investe na educação de
+          crianças em situação de pobreza em países africanos e na Suíça.</p>
+                <a href="fundacao.html" class="cta-button">SAIBA MAIS SOBRE O TRABALHO</a>
+              </div>
+          </section>
+            <section id="momentos">
+            <h2>Momentos Marcantes</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Debut Profissional</h3>
+                    <p>Entrou no circuito profissional em 1998 e rapidamente se destacou.</p>
+                  </div>
+                <div class="card">
+                    <h3>Retorno Triunfante</h3>
+                    <p>Voltou ao topo após lesões, mostrando grande resiliência.</p>
+                  </div>
+                <div class="card">
+                    <h3>Filantropia & Legado</h3>
+                    <p>Além das quadras, dedica‑se a projetos sociais e mentoria de atletas.</p>
+                  </div>
+              </div>
+          </section>
+
+        <section id="contato" class="contact">
+            <h2>Contato</h2>
+            <p>Email: <a href="mailto:contato@rogerfederer.com">contato@rogerfederer.com</a></p>
+            <p>Telefone: (11) 94196‑8728</p>
+            <p>Endereço: 1271 Avenue of the Americas, New York, NY 10020</p>
+          </section>
+      </div>
+
+      <footer>
+          <p>© 2025 ROGER FEDERER – TODOS OS DIREITOS RESERVADOS</p>
+        </footer>
+
 </body>
 
 </html>
