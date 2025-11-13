@@ -1,14 +1,16 @@
 <!DOCTYPE html>
-<html lang="pt‑BR">
+<html lang="pt-BR">
 
-<head>  
-    <meta charset="UTF‑8">  
-    <meta name="viewport" content="width=device-width, initial-scale=1">   <title>Roger Federer Foundation – Impacto
-        Social</title>  
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Roger Federer Foundation – Impacto Social</title>
+
     <link
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@300;400;600&display=swap"
-        rel="stylesheet">   <style>
-        /* Paleta de Cores: Repetição dos estilos para consistência */
+        rel="stylesheet">
+
+    <style>
         :root {
             --color-rolex-green: #006039;
             --color-rolex-gold: #A37E2C;
@@ -19,7 +21,6 @@
             --color-shadow: rgba(0, 0, 0, 0.08);
         }
 
-        /* reset básico */
         * {
             margin: 0;
             padding: 0;
@@ -27,24 +28,13 @@
         }
 
         body {
-            font-family: 'Open Sans', sans-serif;
+            font-family: 'Open Sans', sans-serif;
             background: var(--color-background);
             color: var(--color-text);
+            line-height: 1.6;
         }
 
-        header {
-            background: var(--color-rolex-green);
-            color: var(--color-light);
-            padding: 40px 20px;
-            text-align: center;
-        }
-
-        header h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: 3rem;
-            letter-spacing: 1px;
-        }
-
+        /* ===== NAVBAR ===== */
         nav {
             background: var(--color-light);
             box-shadow: 0 1px 3px var(--color-shadow);
@@ -65,8 +55,10 @@
         nav .logo {
             font-family: 'Playfair Display', serif;
             color: var(--color-rolex-green);
-            font-size: 1.6rem;
+            font-size: 1.7rem;
             text-decoration: none;
+            font-weight: bold;
+            letter-spacing: 1px;
         }
 
         nav ul {
@@ -86,26 +78,34 @@
             color: var(--color-rolex-green);
         }
 
+        /* ===== HERO ===== */
         .hero-small {
-            background: var(--color-rolex-green);
+            background: linear-gradient(rgba(0, 96, 57, 0.85), rgba(0, 96, 57, 0.85)),
+                url('https://rogerfedererfoundation.org/assets/hero-image.jpg') center/cover no-repeat;
             color: var(--color-light);
-            height: 250px;
+            height: 320px;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero-small h2 {
             font-family: 'Playfair Display', serif;
-            font-size: 2.8rem;
+            font-size: 3rem;
             letter-spacing: 1px;
         }
 
         .hero-small p {
-            font-family: 'Open Sans', sans-serif;
             font-size: 1.2rem;
             font-weight: 300;
             margin-top: 10px;
+            max-width: 700px;
         }
 
+        /* ===== CONTAINER E SEÇÕES ===== */
         .container {
             max-width: 1100px;
             margin: 80px auto;
@@ -119,11 +119,21 @@
 
         section h2 {
             font-family: 'Playfair Display', serif;
-            font-size: 2.8rem;
+            font-size: 2.6rem;
             color: var(--color-rolex-green);
-            padding-bottom: 10px;
-            margin-bottom: 20px;
+            margin-bottom: 25px;
             letter-spacing: 1px;
+            position: relative;
+        }
+
+        section h2::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 3px;
+            background: var(--color-rolex-gold);
+            margin: 10px auto 0;
+            border-radius: 2px;
         }
 
         section p {
@@ -131,56 +141,73 @@
             margin: 0 auto 40px;
             font-size: 1.1rem;
             color: var(--color-text);
-            line-height: 1.6;
-            text-align: left;
+            line-height: 1.7;
         }
 
-        /* Ajuste de parágrafo para a nova página */
-        #missao p,
-        #pilares p {
-            text-align: center;
-            max-width: 100%;
-            margin-bottom: 20px;
-        }
-
-        /* Grid para os Pilares */
+        /* ===== GRID DE PILARES ===== */
         .pillars-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-template-columns: repeat(3, 1fr);
             gap: 30px;
-            text-align: left;
             margin-top: 40px;
+            align-items: stretch;
         }
 
         .pillar-card {
             background: var(--color-light);
-            padding: 25px;
-            border-radius: 8px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
             border-top: 4px solid var(--color-rolex-gold);
-            /* Toque dourado */
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100%;
+        }
+
+        .pillar-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
         }
 
         .pillar-card h3 {
             font-family: 'Playfair Display', serif;
             color: var(--color-dark);
             margin-bottom: 10px;
-            font-size: 1.8rem;
+            font-size: 1.6rem;
         }
 
         .pillar-card p {
             font-size: 1rem;
-            color: #666;
-            margin: 0;
-            line-height: 1.5;
+            color: #555;
         }
 
+        /* ===== BOTÃO PADRÃO ===== */
+        .cta-button {
+            display: inline-block;
+            background: var(--color-rolex-gold);
+            color: var(--color-light);
+            font-weight: 600;
+            padding: 14px 36px;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(163, 126, 44, 0.25);
+        }
+
+        .cta-button:hover {
+            background: var(--color-rolex-green);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+            color: var(--color-light);
+        }
+
+        /* ===== FOOTER ===== */
         footer {
             background: var(--color-rolex-green);
             color: var(--color-light);
             text-align: center;
             padding: 25px 0;
-            font-family: 'Open Sans', sans-serif;
             font-size: 0.9rem;
             letter-spacing: 0.5px;
         }
@@ -189,51 +216,109 @@
             margin: 0;
         }
 
-        @media(max-width:768px) {
+        /* ===== RESPONSIVO ===== */
+        @media(max-width:900px) {
+            .pillars-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media(max-width:600px) {
             .pillars-grid {
                 grid-template-columns: 1fr;
             }
+        }
+
+        @media(max-width:768px) {
+            .hero-small h2 {
+                font-size: 2.2rem;
+            }
 
             .hero-small {
-                font-size: 2rem;
-                height: 200px;
+                height: 260px;
             }
         }
     </style>
 </head>
 
-<body>   <header>     <h1>ROGER FEDERER</h1>   </header>   <nav>     <div class="container">       <a href="index.html"
-                class="logo">RF</a>       <ul>         <li><a href="index.html#sobre">SOBRE</a></li>         <li><a
-                        href="index.html#recordes">RECORDES</a></li>         <li><a href="#missao">FUNDAÇÃO</a></li>    
-                    <li><a href="index.html#contato">CONTATO</a> </li>       </ul>     </div>   </nav>   <div
-        class="hero-small">     <h2>Roger Federer Foundation</h2>     <p>Dando às crianças a chance de controlar seu
-            futuro.</p>   </div>   <div class="container">     <section id="missao">       <h2>Nossa Missão</h2>      
-            <p style="max-width: 900px; text-align: center;">A Roger Federer Foundation acredita que toda criança merece
-                a oportunidade de ter um bom começo em sua jornada educacional. Nosso foco é promover a educação
-                infantil precoce em países africanos e na Suíça, capacitando as crianças a controlar seu futuro
-                ativamente.</p>       <p style="max-width: 900px; text-align: center;">Desde 2003, investimos em
-                programas sustentáveis e eficazes, trabalhando diretamente com organizações locais cuidadosamente
-                selecionadas para garantir que nosso impacto seja duradouro e autossustentável.</p>    
-        </section>    
-        <section id="pilares">       <h2>Nossos Pilares de Trabalho</h2>       <div class="pillars-grid">              
-                  <div class="pillar-card">           <h3>1. Educação Precoce</h3>           <p>Foco em serviços de
-                        educação infantil de qualidade, pois é a base para todo o aprendizado futuro e o principal
-                        caminho para sair da pobreza.</p>         </div>         <div class="pillar-card">          
-                    <h3>2. Parcerias Locais</h3>           <p>Trabalhamos exclusivamente com organizações locais.
-                        Acreditamos no potencial das pessoas e as capacitamos para melhorar suas próprias situações.</p>
-                           
-                </div>         <div class="pillar-card">           <h3>3. Sustentabilidade</h3>          
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">RF</a>
+            <ul>
+                <li><a href="index.html#sobre">SOBRE</a></li>
+                <li><a href="index.html#recordes">RECORDES</a></li>
+                <li><a href="#missao">FUNDAÇÃO</a></li>
+                <li><a href="index.html#contato">CONTATO</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <div class="hero-small">
+        <h2>Roger Federer Foundation</h2>
+        <p>Dando às crianças a chance de controlar seu futuro.</p>
+    </div>
+
+    <!-- Conteúdo principal -->
+    <div class="container">
+
+        <section id="missao">
+            <h2>Nossa Missão</h2>
+            <p>A Roger Federer Foundation acredita que toda criança merece a oportunidade de ter um bom começo em sua
+                jornada
+                educacional. Nosso foco é promover a educação infantil precoce em países africanos e na Suíça,
+                capacitando as
+                crianças a controlar seu futuro ativamente.</p>
+            <p>Desde 2003, investimos em programas sustentáveis e eficazes, trabalhando diretamente com organizações
+                locais
+                cuidadosamente selecionadas para garantir que nosso impacto seja duradouro e autossustentável.</p>
+        </section>
+
+        <section id="pilares">
+            <h2>Nossos Pilares de Trabalho</h2>
+            <div class="pillars-grid">
+                <div class="pillar-card">
+                    <h3>1. Educação Precoce</h3>
+                    <p>Foco em serviços de educação infantil de qualidade, pois é a base para todo o aprendizado futuro
+                        e o
+                        principal caminho para sair da pobreza.</p>
+                </div>
+
+                <div class="pillar-card">
+                    <h3>2. Parcerias Locais</h3>
+                    <p>Trabalhamos exclusivamente com organizações locais. Acreditamos no potencial das pessoas e as
+                        capacitamos
+                        para melhorar suas próprias situações.</p>
+                </div>
+
+                <div class="pillar-card">
+                    <h3>3. Sustentabilidade</h3>
                     <p>Garantimos que nossos programas sejam sustentáveis, focando no desenvolvimento de habilidades e
-                        na aceitação de responsabilidade pela comunidade.</p>        
-                </div>       </div>     </section>
-            <section id="doacao">       <h2>Faça Parte Deste Legado</h2>       <p>Seu apoio nos ajuda a alcançar mais
-                crianças em necessidade. Clique no link abaixo para fazer uma doação e mudar um futuro hoje.</p>      
-            <a href="#" class="cta-button"
-                style="background: var(--color-rolex-green); color: var(--color-light); margin-top: 10px;">DOAR
-                AGORA</a>    
-        </section>  
-    </div>   <footer>     <p>© 2025 ROGER FEDERER FOUNDATION – TODOS OS DIREITOS
-            RESERVADOS</p>   </footer>
+                        na
+                        aceitação de responsabilidade pela comunidade.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="doacao">
+            <h2>Faça Parte Deste Legado</h2>
+            <p>Seu apoio nos ajuda a alcançar mais crianças em necessidade. Clique no botão abaixo para fazer uma doação
+                e
+                mudar um futuro hoje.</p>
+
+            <!-- 🔗 Botão atualizado -->
+            <a href="https://rogerfedererfoundation.org/" target="_blank" class="cta-button">DOAR AGORA</a>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2025 ROGER FEDERER FOUNDATION – TODOS OS DIREITOS RESERVADOS</p>
+    </footer>
+
 </body>
 
 </html>

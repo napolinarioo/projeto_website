@@ -98,17 +98,25 @@
     }
 
     .hero {
-      background: url('imagens/roger2.jpg') no-repeat center/cover;
-      height: 450px;
+
+      background:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("images/roger4.jpg") center/cover no-repeat;
+
+      height: 480px;
       display: flex;
       justify-content: center;
-      align-items: center;
-      --color: var(--color-rolex-green);
-      --text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+      align-items: top;
+      text-align: center;
+      padding-top: 70px;
+      /* Estilos do texto */
+      color: var(--color-light);
       font-family: 'Playfair Display', serif;
-      font-size: 2.8rem;
+      font-size: 3rem;
       letter-spacing: 1px;
+      text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
     }
+
 
 
     .container {
@@ -243,14 +251,18 @@
     }
 
     footer {
-      background: var(--color-rolex-green);
-      color: var(--color-light);
+      background: #1c7049;
+      color: #ffffff;
+      /* branco */
       text-align: center;
-      padding: 25px 0;
+      /* centraliza o texto */
+      padding: 50px 0;
       font-family: 'Open Sans', sans-serif;
       font-size: 0.9rem;
       letter-spacing: 0.5px;
+      line-height: 1.6;
     }
+
 
     footer p {
       margin: 0;
@@ -268,7 +280,8 @@
       }
 
       .video-wrapper iframe {
-       height: 100vh; /* ocupa 100% da altura da tela */
+        height: 100vh;
+        /* ocupa 100% da altura da tela */
 
       }
     }
@@ -366,8 +379,8 @@
       </div>
 
       <footer>
-          <p>© 2025 ROGER FEDERER – TODOS OS DIREITOS RESERVADOS</p>
-        </footer>
+      <p>Nathália Polinário | INF1E | Número 19</p>
+    </footer>
 
 </body>
 
